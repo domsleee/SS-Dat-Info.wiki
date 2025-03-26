@@ -16,7 +16,10 @@ Notes:
 * More resolution options for OpenGL (e.g. 4k)
 
 # Screenshots
+### Original font vs 4x font, 1600x1200 (Time Attack)
 <img src="https://github.com/user-attachments/assets/e9617eab-134f-4586-b790-7e78e73c73ca" width=600>
+
+## Widescreen with 16:9 FOV, 4x fonts and opaque ghosts (Time Attack)
 <img src="https://github.com/user-attachments/assets/a54b0b96-2321-457d-a37d-b5195607d52b" width=720>
 
 

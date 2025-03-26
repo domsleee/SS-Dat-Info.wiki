@@ -3,6 +3,7 @@
 # Installation
 * Download the zip from https://github.com/domsleee/SS-Dat-Info/releases/latest
 * Extract into `Supreme` folder
+* When running `supreme.exe`, the launcher will show up
 
 Notes:
 * The `Data/` folder is used for high resolution fonts. If you use these, be sure to tick `Use 4x Fonts`

@@ -1,6 +1,7 @@
 ![image](https://github.com/user-attachments/assets/5e52a1ca-b031-4bb8-b52e-1d86a5655d91)
 
 # Installation
+* Download the zip from https://github.com/domsleee/SS-Dat-Info/releases/latest
 * Extract into `Supreme` folder
 * The `Data/` folder is used for high resolution fonts. If you use these, be sure to tick `Use 4x Fonts`
 * For `SupremeDemo`, rename `Display_Config.exe` to `Demo_Display_Config.exe`.

@@ -1,18 +1,18 @@
 ![image](https://github.com/user-attachments/assets/5e52a1ca-b031-4bb8-b52e-1d86a5655d91)
 
-## Installation
+# Installation
 * Extract into `Supreme` folder
 * The `Data/` folder is used for high resolution fonts. If you use these, be sure to tick `Use 4x Fonts`
 * For `SupremeDemo`, rename `Display_Config.exe` to `Demo_Display_Config.exe`.
 
-## Features
+# Features
 * High Resolution fonts (makes the game load the font sprites as 128x128 instead of 32x32)
 * Opaque replay ghosts
 * [FOV Fix from AlphaYellowWidescreenFixes](https://github.com/alphayellow1/AlphaYellowWidescreenFixes/releases/tag/supremesnowboarding) is adopted for this launcher: 
    * This launcher supports the FOV fix with OpenGL, and it works for SupremeDemo as well
 * More resolution options for OpenGL (e.g. 4k)
 
-## Screenshots
+# Screenshots
 <img src="https://github.com/user-attachments/assets/e9617eab-134f-4586-b790-7e78e73c73ca" width=600>
 <img src="https://github.com/user-attachments/assets/a54b0b96-2321-457d-a37d-b5195607d52b" width=720>
 

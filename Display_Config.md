@@ -15,6 +15,10 @@ Notes:
    * This launcher supports the FOV fix with OpenGL, and it works for SupremeDemo as well
 * More resolution options for OpenGL (e.g. 4k)
 
+# Credits
+* Thanks to the [USSHF discord](https://discord.com/channels/1305842972126085141/1334759048125485087) for identifying problems and having many suggestions on how to improve this 💪
+* Code from [AlphaYellowWidescreenFixes](https://github.com/alphayellow1/AlphaYellowWidescreenFixes/blob/ab93bd40ce73caf984646fef93362e4603b66d88/source/fixes/SupremeSnowboardingFOVFix/dllmain.cpp#L1) was used for the `Change FOV` option
+
 # Screenshots
 ## Original font vs 4x font, 1600x1200 (Time Attack)
 <img src="https://github.com/user-attachments/assets/e9617eab-134f-4586-b790-7e78e73c73ca" width=600>

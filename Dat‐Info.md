@@ -34,15 +34,15 @@ function getTimingDataFromHeader(hexData: string, endNameAddr: number): TimingDa
 Notable that the checkpoint 2 crossing time is not recorded in the header.
 
 ### 1.2 Position data
-It also has the position data for every `0.01`, so for a recording of 60.76 seconds, there are 6076 coordinate blocks.
+It also has the position data for every 0.01s, so for a recording of 60.76s, there are 6076 coordinate blocks.
 
 ## 2. The data we can extract from the levels
 Using the level data, for example `Data/Levels/Alpine/Tracks/Easy/Day/Level_Data.txt`, we can extract the following objects
 * `Player_Start_Location`: A point where the player starts
-* `Start_Point`: A bounded plane that starts the timer (a circle of radius 90)
-* `Check_Point_1`: A bounded plane that marks checkpoint 1 (a circle of radius 90)
-* `Check_Point_2`: A bounded plane that marks checkpoint 2 (a circle of radius 90)
-* `Finish_Point`: A bounded plane that marks the finish line, stopping the timer (a circle of radius 90)
+* `Start_Point`: A bounded plane that starts the timer (a circle of radius 90m)
+* `Check_Point_1`: A bounded plane that marks checkpoint 1 (a circle of radius 90m)
+* `Check_Point_2`: A bounded plane that marks checkpoint 2 (a circle of radius 90m)
+* `Finish_Point`: A bounded plane that marks the finish line, stopping the timer (a circle of radius 90m)
 
 Notes:
 * `uniform_scale` has no impact on the radius of 90, for example, check the finish (`Finish_Point`) of Alpine Easy.
@@ -79,12 +79,12 @@ Using [circleTool/](https://domsleee.github.io/SS-Dat-Info/circleTool/) to gener
 
 <img src="https://github.com/user-attachments/assets/eeeb78e2-c50c-4b70-be8c-39624b5fe303" width="800">
 
-The data is accurate to ±0.01s, and the checkpoint circles do not intersect, and the player can't travel between them within `0.02`.
+The data is accurate to ±0.01s, and the checkpoint circles do not intersect, and the player can't travel between them within 0.02s.
 
 The problem we are avoiding is, if the data reports:
-* `18.01` for checkpoint 1 time
-* the coordinate data crosses AM checkpoint 1 in `18.00`
-* the coordinate data crosses AE checkpoint 1 in `18.02`
+* 18.01 for checkpoint 1 time
+* the coordinate data crosses AM checkpoint 1 in 18.00
+* the coordinate data crosses AE checkpoint 1 in 18.02
 
 It would be ambiguous between AE and AM, but the player can not go this fast without cheating [calculation for km/h required].
 
@@ -92,7 +92,7 @@ A second special case is [Oleg M's run of Village Medium v2](https://www.youtube
 
 ## Determining `TrackName` of a dat file
 The scoring is:
-1. The player starts within 2 units of any `Player_Start_Location`
+1. The player starts within 2m of any `Player_Start_Location`
 2. The first cross of any `Start_Point` is within ±0.01s of the reported time
 3. The first cross of any `Check_Point_1` is within ±0.01s of the reported time
 4. The first cross of any `Finish_Point` is within ±0.01s of the reported time

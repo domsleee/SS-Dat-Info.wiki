@@ -55,14 +55,41 @@ Check_Point_1 {
 Using Cheat Engine, the in game x,y,z coordinates are:
 > ["xxx_Point_74", [608.411011, -551.169128, 654.901001]],
 
-Mainly, the y-value changed (`Level_Data.txt` is `-465.376`, real value is `-551.169128`) , the x and z values are minor rounding errors. It is a 4th quadrant coordinate system, so 
+Mainly, the y-value changed (`Level_Data.txt` is `-465.376`, real value is `-551.169128`) , the x and z values are minor rounding errors.
 
+The Start_Point has `y` of `-817` and the Finish_Point has `y` of `315`, so a smaller value of `y` means that `Check_Point_1` was moved up to match the ground level.
+
+## Special cases
 
 For the 9 main tracks, the starting position can differentiate them, with the exception of
 * Alpine Easy/Medium/Hard
 * Forest Medium/Hard
 
-## Special cases
-For Alpine Easy/Medium/Hard, the time it crosses check
+For Alpine Easy/Medium/Hard, we can compare when the coordinate data crosses checkpoint 1, with the reported checkpoint 1 time.
+
+Using [circleTool/](https://domsleee.github.io/SS-Dat-Info/circleTool/) to generate the checkpoint 1 circles:
+
 <img src="https://github.com/user-attachments/assets/eeeb78e2-c50c-4b70-be8c-39624b5fe303" width="800">
+
+The data is accurate to `+- 0.01`, and the checkpoint circles do not intersect, and the player can't travel between them within `0.02`.
+
+The problem we are avoiding is, if the data reports:
+* `18.01` for checkpoint 1 time
+* the coordinate data crosses AE checkpoint 1 in `18.00`
+* the coordinate data crosses AM checkpoint 1 in `18.02`
+
+It would be ambiguous between AE and AM, but the player can not go this fast without cheating [calculation for km/h required].
+
+A second special case is [Oleg M's run of Village Medium v2](https://www.youtube.com/watch?v=kPfqeB5JEh0), which is identical to Village Medium except for an added checkpoint 2. Checking if the coordinate data crosses checkpoint 2 can identify that this is v2 run.
+
+## Logic - Scoring
+The scoring is:
+1. The player starts within 2 units of any `Player_Start_Location`
+2. The first cross of any `Start_Point` is within `+-0.01` of the reported time
+3. The first cross of any `Check_Point_1` is within `+-0.01` of the reported time
+4. The first cross of any `Finish_Point` is within `+-0.01` of the reported time
+5. A cross of any `Check_Point_2` exists with all of these true:
+    * After the first cross of any `Start_Point`, if it exists
+    * After the first cross of any `Check_Point_1`, if it exists
+    * Before the first cross of any `Finish_Point`, if it exists
 

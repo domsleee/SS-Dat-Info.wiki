@@ -16,7 +16,7 @@ The main questions the tool can answer are:
 ### 1.1 The header
 The first few bytes of the dat file has some timings:
 ```typescript
-function getTimingData(hexData: string, endNameAddr: number): TimingDataFromHeader {
+function getTimingDataFromHeader(hexData: string, endNameAddr: number): TimingDataFromHeader {
   // for FM Matt 54.35
   // 63.78 (total recording time)
   // 6.41  (cross start + start delay)

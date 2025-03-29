@@ -79,7 +79,7 @@ Using [circleTool/](https://domsleee.github.io/SS-Dat-Info/circleTool/) to gener
 
 <img src="https://github.com/user-attachments/assets/eeeb78e2-c50c-4b70-be8c-39624b5fe303" width="800">
 
-The data is accurate to `+- 0.01`, and the checkpoint circles do not intersect, and the player can't travel between them within `0.02`.
+The data is accurate to ±0.01s, and the checkpoint circles do not intersect, and the player can't travel between them within `0.02`.
 
 The problem we are avoiding is, if the data reports:
 * `18.01` for checkpoint 1 time

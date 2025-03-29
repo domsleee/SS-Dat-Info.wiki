@@ -83,8 +83,8 @@ The data is accurate to ±0.01s, and the checkpoint circles do not intersect, an
 
 The problem we are avoiding is, if the data reports:
 * `18.01` for checkpoint 1 time
-* the coordinate data crosses AE checkpoint 1 in `18.00`
-* the coordinate data crosses AM checkpoint 1 in `18.02`
+* the coordinate data crosses AM checkpoint 1 in `18.00`
+* the coordinate data crosses AE checkpoint 1 in `18.02`
 
 It would be ambiguous between AE and AM, but the player can not go this fast without cheating [calculation for km/h required].
 

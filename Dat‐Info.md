@@ -1,11 +1,17 @@
-# What is it?
-Supreme Snowboarding saves replay files in `*.dat` files, for example, `Replay_0.dat`.
+Supreme Snowboarding saves replay files in `*.dat` files, for example, `Data\Levels\Alpine\Tracks\Easy\Replays\Replay_0.dat`.
 
 This tool analyzes the files and provides info about the splits, it is live here: https://domsleee.github.io/SS-Dat-Info/
 
-# Logic to tell tracks apart
+# Motivation
 
-## 1.The data we can extract from the replay dat file
+The main questions the tool can answer are:
+1. Which track is the file about? It isn't mentioned in the file
+2. Is the replay legitimate? Does it pass the start, checkpoint1, checkpoint2 and finish?
+3. What is the checkpoint 2 time? Only Start/CP1/Finish are recorded.
+
+# Answering these questions from the `*.dat` file
+
+## 1.The data we can extract from the replay `*.dat` file
 
 ### 1.1 The header
 The first few bytes of the dat file has some timings:
@@ -31,16 +37,18 @@ Notable that the checkpoint 2 crossing time is not recorded in the header.
 It also has the position data for every `0.01`, so for a recording of 60.76 seconds, there are 6076 coordinate blocks.
 
 ## 2. The data we can extract from the levels
-Using `Level_Data.txt`, for example `Data/Levels/Alpine/Tracks/Easy/Day/Level_Data.txt`, we can extract the following objects
+Using the level data, for example `Data/Levels/Alpine/Tracks/Easy/Day/Level_Data.txt`, we can extract the following objects
 * `Player_Start_Location`: A point where the player starts
 * `Start_Point`: A bounded plane that starts the timer (a circle of radius 90)
 * `Check_Point_1`: A bounded plane that marks checkpoint 1 (a circle of radius 90)
 * `Check_Point_2`: A bounded plane that marks checkpoint 2 (a circle of radius 90)
 * `Finish_Point`: A bounded plane that marks the finish line, stopping the timer (a circle of radius 90)
 
-It is notable that the coordinate data of the objects do not match their definitions in `Level_Data.txt` when it is actually rendered, because the game moves the object down to match the ground.
+Notes:
+* `uniform_scale` has no impact on the radius of 90, for example, check the finish (`Finish_Point`) of Alpine Easy.
+* The `loc` of the objects do not match their definitions in `Level_Data.txt` when it is actually rendered, because the game moves the object down to match the ground.
 
-A clear example is Alpine Medium:
+A clear example of `loc` not being the actual coordinates is Alpine Medium:
 ```
 Check_Point_1 {
   uniform_scale        = 1;
@@ -57,7 +65,7 @@ Using Cheat Engine, the in game x,y,z coordinates are:
 
 Mainly, the y-value changed (`Level_Data.txt` is `-465.376`, real value is `-551.169128`) , the x and z values are minor rounding errors.
 
-The Start_Point has `y` of `-817` and the Finish_Point has `y` of `315`, so a smaller value of `y` means that `Check_Point_1` was moved up to match the ground level.
+The `Start_Point` has `y` of `-817` and the `Finish_Point` has `y` of `315`, so a smaller value of `y` means that `Check_Point_1` was moved up to match the ground level.
 
 ## Special cases
 
@@ -82,14 +90,20 @@ It would be ambiguous between AE and AM, but the player can not go this fast wit
 
 A second special case is [Oleg M's run of Village Medium v2](https://www.youtube.com/watch?v=kPfqeB5JEh0), which is identical to Village Medium except for an added checkpoint 2. Checking if the coordinate data crosses checkpoint 2 can identify that this is v2 run.
 
-## Logic - Scoring
+## Determining `TrackName` of a dat file
 The scoring is:
 1. The player starts within 2 units of any `Player_Start_Location`
-2. The first cross of any `Start_Point` is within `+-0.01` of the reported time
-3. The first cross of any `Check_Point_1` is within `+-0.01` of the reported time
-4. The first cross of any `Finish_Point` is within `+-0.01` of the reported time
+2. The first cross of any `Start_Point` is within ±0.01s of the reported time
+3. The first cross of any `Check_Point_1` is within ±0.01s of the reported time
+4. The first cross of any `Finish_Point` is within ±0.01s of the reported time
 5. A cross of any `Check_Point_2` exists with all of these true:
     * After the first cross of any `Start_Point`, if it exists
     * After the first cross of any `Check_Point_1`, if it exists
     * Before the first cross of any `Finish_Point`, if it exists
+
+Each of these is one point. If one track scores more than all the others, it is considered a match (with the exception of FM/FH).
+
+The CP2 split borrows the logic from point 5.
+
+A replay is only valid if it scores the max amount of points, which is 5 points.
 

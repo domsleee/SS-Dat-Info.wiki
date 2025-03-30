@@ -2,6 +2,12 @@ Supreme Snowboarding saves replay files in `*.dat` files, for example, `Data\Lev
 
 This tool analyzes the files and provides info about the splits, it is live here: https://domsleee.github.io/SS-Dat-Info/
 
+| Valid replay | Replay missing Checkpoint 2, mentioned in [this PR](https://github.com/domsleee/SS-Dat-Info/pull/3#issue-2904449939)|
+|--------|------|
+|![image](https://github.com/user-attachments/assets/3028590e-28e2-48c9-a01b-309e68bedd62)|![image](https://github.com/user-attachments/assets/2aac52b6-82f4-4852-95fa-8ae6f382668f)|
+
+
+
 # Motivation
 
 The main questions the tool can answer are:

@@ -107,8 +107,7 @@ A replay is only valid if it scores the max amount of points, which is 5 points.
 
 * Is it possible to extract key presses from the replay file? It may need to be figured out from the animations
 
-
-## Timing data explanation (FM 54.35)
+# Timing data explanation (FM 54.35)
 
 Here is the header:
 <!-- 
@@ -119,7 +118,6 @@ Here is the header:
 </p> -->
 
 ![image](https://github.com/user-attachments/assets/3f673a1a-b47b-4122-9a20-fc74fcf09c8a)
-
 
 * `ea00`: 6378 (63.78s): Total recording time
 * `4d61747400`: `Matt`, terminated by `00`

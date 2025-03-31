@@ -7,7 +7,10 @@ Differences:
 * DAT Analyzer has some additional fields: "distance break", "speed break", "average speed", "maximum speed", "length of route till finish"
 * Dat Info has information about how far the player was from the bounded planes (start point, CP1, CP2, finish point), as well as how far it was from the nearest starting point
 
-# Output of [DAT Analyzer by Oleg M](https://supreme-snowboarding.eu/miscellaneous.htm)
+# Visual comparison
+An example for Forest Medium 54.35 ([Video](https://www.youtube.com/watch?v=hUP-RKbN9mU)), which is interest interesting because the start line is far away (3.4s after starting):
+
+## Output of [DAT Analyzer by Oleg M](https://supreme-snowboarding.eu/miscellaneous.htm)
 ```shell
 ❯ ./Replay.exe "0.54.35 Matt.dat"
 Data of race of Matt on 2016/8/23
@@ -32,5 +35,5 @@ Distance breaks before/after finish:       0/0
 Speed breaks before/after finish:          0/0
 ```
 
-# Output of [Dat-Info](https://domsleee.github.io/SS-Dat-Info/)
+## Output of [Dat-Info](https://domsleee.github.io/SS-Dat-Info/)
 ![image](https://github.com/user-attachments/assets/62bec83f-0ec6-4765-8795-26d4bb30740e)

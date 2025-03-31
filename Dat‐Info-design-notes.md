@@ -106,3 +106,25 @@ A replay is only valid if it scores the max amount of points, which is 5 points.
 # Future problems
 
 * Is it possible to extract key presses from the replay file? It may need to be figured out from the animations
+
+
+## Timing data explanation (FM 54.35)
+
+Here is the header:
+<!-- 
+<p style="font-family: monospace">
+05000000<span style="background-color: red">ea18</span>000005000000010000000300000004000000<span style="background-color: red">4d
+61747400</span><span style="background-color: orange">8102</span>0000<span style="background-color: red">690a</span>0000<span style="background-color: red">bc17</span>0000000000000200000000
+00003f0000003f48e1fa3e01000000030000000000003f00
+</p> -->
+
+![image](https://github.com/user-attachments/assets/3f673a1a-b47b-4122-9a20-fc74fcf09c8a)
+
+
+* `ea00`: 6378 (63.78s): Total recording time
+* `4d61747400`: `Matt`, terminated by `00`
+* `8102`: 641  (6.41s) : cross start + start delay
+* `690a`: 2665 (26.65s): Checkpoint 1 total time
+* `bc17`: 6076 (60.76s): Total time to finish
+
+The "Lag before start" is 3.01s, which based on coordinate data, not from the header.

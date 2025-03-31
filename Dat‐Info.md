@@ -4,7 +4,7 @@ This tool analyzes the files and provides info about the splits, it is live here
 
 | Valid replay (0.21m from missing Checkpoint 2) | Replay missing Checkpoint 2, mentioned in [this PR](https://github.com/domsleee/SS-Dat-Info/pull/3#issue-2904449939)|
 |--------|------|
-|![image](https://github.com/user-attachments/assets/3028590e-28e2-48c9-a01b-309e68bedd62)|![image](https://github.com/user-attachments/assets/2aac52b6-82f4-4852-95fa-8ae6f382668f)|
+|![image](https://github.com/user-attachments/assets/ee67a529-4730-497a-a090-3e153332b6a2)|![image](https://github.com/user-attachments/assets/6d32def4-f7cb-4d73-aa4b-ba7fcfd4350e)|
 
 # Motivation
 

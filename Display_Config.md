@@ -1,20 +1,16 @@
-![image](https://github.com/user-attachments/assets/5e52a1ca-b031-4bb8-b52e-1d86a5655d91)
+![Display_Config](https://github.com/user-attachments/assets/02cf52c4-798c-43fa-9925-aff4c0ead855)
 
 # Installation
 * Download the zip from https://github.com/domsleee/SS-Dat-Info/releases/latest
 * Extract into `Supreme` folder
 * When running `supreme.exe`, the launcher will show up
-
-Notes:
-* The `Data/` folder is used for high resolution fonts. If you use these, be sure to tick `Use 4x Fonts`
-* For `SupremeDemo`, rename `Display_Config.exe` to `Demo_Display_Config.exe`.
+* (Optional) For `Use 4x Fonts`: An external download of [4xFonts.zip](https://github.com/domsleee/SS-Dat-Info/releases/download/0.3.2/4xFonts.zip) is required.
+* (Optional) For `SupremeDemo`, rename `Display_Config.exe` to `Demo_Display_Config.exe`.
 
 # Features
-* High Resolution fonts (makes the game load the font sprites as 128x128 instead of 32x32)
-* Opaque replay ghosts
-* [FOV Fix from AlphaYellowWidescreenFixes](https://github.com/alphayellow1/AlphaYellowWidescreenFixes/releases/tag/supremesnowboarding) is adopted for this launcher: 
-   * This launcher supports the FOV fix with OpenGL, and it works for SupremeDemo as well
+* Convenient place to configure hidden graphics settings of the game (e.g. render distance, ground detail, ghost player)
 * More resolution options for OpenGL (e.g. 4k)
+* Modifications "Trainer Options" that add functionality to the game using hooks
 
 # Credits
 * Thanks to the [USSHF discord](https://discord.com/channels/1305842972126085141/1334759048125485087) for identifying problems and having many suggestions on how to improve this 💪

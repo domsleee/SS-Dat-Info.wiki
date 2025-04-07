@@ -1,4 +1,4 @@
-![Display_Config](https://github.com/user-attachments/assets/02cf52c4-798c-43fa-9925-aff4c0ead855)
+![Display_Config](https://github.com/user-attachments/assets/3b8166b2-13c9-4c62-8f90-e499f7207926)
 
 # Installation
 * Download the zip from https://github.com/domsleee/SS-Dat-Info/releases/latest

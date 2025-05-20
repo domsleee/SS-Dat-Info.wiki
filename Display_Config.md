@@ -21,7 +21,7 @@ All of these additional controls work when playing the level, and not in the pau
 | <kbd>m</kbd>         | Toggle music                                                            |
 | <kbd>Shift + m</kbd> | Toggle game sounds                                                      |
 | <kbd>F7</kbd>        | Go to replay camera in player POV. It's a work in progress.<sup>1</sup> |
-| <kbd>g</kbd>         | Toggle ghost modes (requires restart of the level to update)            |
+| <kbd>g</kbd>         | Toggle ghost modes. Requires pause > restart to see changes.            |
 
 1.  It's the same as <kbd>ori</kbd> + <kbd>aja</kbd> + <kbd>F6</kbd> + <kbd>r</kbd> + <kbd>c</kbd>, but without activating those cheats. It's a work in progress to remove the captions.
 

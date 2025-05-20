@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/20281867-310a-41a5-ba2a-47fdd1a3420a)
+![image](https://github.com/user-attachments/assets/90874271-f363-4bde-9ee7-97284992d1cf)
 
 # Installation
 * Download the zip from https://github.com/domsleee/SS-Dat-Info/releases/latest
@@ -11,6 +11,19 @@
 * Convenient place to configure hidden graphics settings of the game (e.g. render distance, ground detail, ghost player)
 * More resolution options for OpenGL (e.g. 4k)
 * Modifications "Trainer Options" that add functionality to the game using hooks
+
+## `✅ Custom controls` checkbox
+
+All of these additional controls work when playing the level, and not in the pause menu.
+
+| Control              | Action                                                                  |
+| -------------------- | ----------------------------------------------------------------------- |
+| <kbd>m</kbd>         | Toggle music                                                            |
+| <kbd>Shift + m</kbd> | Toggle game sounds                                                      |
+| <kbd>F7</kbd>        | Go to replay camera in player POV. It's a work in progress.<sup>1</sup> |
+| <kbd>g</kbd>         | Toggle ghost modes (requires restart of the level to update)            |
+
+1.  It's the same as <kbd>ori</kbd> + <kbd>aja</kbd> + <kbd>F6</kbd> + <kbd>r</kbd> + <kbd>c</kbd>, but without activating those cheats. It's a work in progress to remove the captions.
 
 # Credits
 * Thanks to the [USSHF discord](https://discord.com/channels/1305842972126085141/1334759048125485087) for identifying problems and having many suggestions on how to improve this 💪

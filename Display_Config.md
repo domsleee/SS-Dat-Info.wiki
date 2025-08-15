@@ -25,6 +25,8 @@ All of these additional controls work when playing the level, and not in the pau
 
 1.  It's the same as <kbd>ori</kbd> + <kbd>aja</kbd> + <kbd>F6</kbd> + <kbd>r</kbd> + <kbd>c</kbd>, but without activating those cheats. It's a work in progress to remove the captions.
 
+It also impacts <kbd>aja</kbd> + <kbd>s</kbd> functionality. Instead of saving as `Replay.dat`, it will save with a timestamp, for example, `2025-08-15-211910-Replay.dat`.
+
 # Credits
 * Thanks to the [USSHF discord](https://discord.com/channels/1305842972126085141/1334759048125485087) for identifying problems and having many suggestions on how to improve this 💪
 * Code from [AlphaYellowWidescreenFixes](https://github.com/alphayellow1/AlphaYellowWidescreenFixes/blob/ab93bd40ce73caf984646fef93362e4603b66d88/source/fixes/SupremeSnowboardingFOVFix/dllmain.cpp#L1) was used for the `Change FOV` option

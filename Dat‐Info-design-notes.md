@@ -119,10 +119,12 @@ Here is the header:
 
 ![image](https://github.com/user-attachments/assets/3f673a1a-b47b-4122-9a20-fc74fcf09c8a)
 
-* `ea00`: 6378 (63.78s): Total recording time
-* `4d61747400`: `Matt`, terminated by `00`
-* `8102`: 641  (6.41s) : cross start + start delay
-* `690a`: 2665 (26.65s): Checkpoint 1 total time
-* `bc17`: 6076 (60.76s): Total time to finish
+| Offset                 | Value      | Explanation                            |
+| ---------------------- | ---------- | -------------------------------------- |
+| 0x04                   | ea18       | 6378 (63.78s): Total recording time    |
+| 0x18                   | 4d61747400 | `Matt`, terminated by `00`             |
+| 0x19 + len(name)       | 8102       | 641 (6.41s): cross start + start delay |
+| 0x19 + len(name) + 0x4 | 690a       | 2665 (26.65s): Checkpoint 1 total time |
+| 0x19 + len(name) + 0x8 | bc17       | 6076 (60.76s): Total time to finish    |
 
 The "Lag before start" is 3.01s, which based on coordinate data, not from the header.

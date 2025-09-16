@@ -96,3 +96,10 @@ Original ticks        : 6800
 24-bit precision (DX6): 6800
 53-bit precision (OGL): 6800
 ```
+
+Looking at all possible times between 0.00 and 3:00.00:
+```
+DX only correct   : 9230 / 18000 (51.27%)
+DX and OGL correct: 4586 / 18000 (25.48%)
+Both wrong        : 4185 / 18000 (23.25%)
+```

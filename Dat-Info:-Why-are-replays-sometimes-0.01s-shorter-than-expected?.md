@@ -69,8 +69,8 @@ In terms of replay time, it only causes a 0.01s discrepancy sometimes due to err
 
 This is what the game is doing:
 ```assembly
-fld ticks                 ; load number ticks into FPU. E.g. 1:22.91 is 8291 (as a 4-bit float EB D1 A5 42)
-fmul mult                 ; mul FPU by mul, which is 0.01 (this step is impacted by the precision control!)
+fld orig_value            ; load number ticks into FPU. E.g. 1:22.91 is 82.91 (as a 4-bit float EB D1 A5 42)
+fmul mult                 ; mul FPU by mul, which is 100.00 (this step is impacted by the precision control!)
 call _ftol                ; FTOL truncates the value in the FPU and stores it in EAX (note: not impacted by precision control)
 mov result_53bit_ogl, eax ; Value is in EAX
 ```
